@@ -1,0 +1,21 @@
+{
+  "run_id": "vit_lora_r16_ep8",
+  "mode": "lora",
+  "rank": 16,
+  "base_model": "facebook/deit-small-patch16-224",
+  "input_size": 112,
+  "epochs": 8,
+  "lr": 0.0005,
+  "batch": 64,
+  "train_samples": 28800,
+  "trainable_params": 298377,
+  "total_params": 21967506,
+  "trainable_pct": 1.358,
+  "best_val_macro_f1": 0.9621,
+  "test_acc": 0.9645,
+  "test_macro_f1": 0.9636,
+  "train_seconds": 1111.9,
+  "test_infer_seconds": 18.91,
+  "device": "mps",
+  "data_hash": "accaba705f10"
+}

@@ -1,0 +1,6 @@
+{
+  "data_hash": "accaba705f10",
+  "train_pool": {"train": 26888, "val": 2956, "test": 2156, "unmatched": 0},
+  "test": {"train": 6725, "val": 738, "test": 537, "unmatched": 0},
+  "shared_images": {"train_pool_vs_test": 0, "train_vs_val": 0}
+}

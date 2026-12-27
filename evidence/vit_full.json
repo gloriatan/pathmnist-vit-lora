@@ -1,0 +1,21 @@
+{
+  "run_id": "vit_full",
+  "mode": "full",
+  "rank": null,
+  "base_model": "facebook/deit-small-patch16-224",
+  "input_size": 112,
+  "epochs": 3,
+  "lr": 5e-05,
+  "batch": 64,
+  "train_samples": 28800,
+  "trainable_params": 21669129,
+  "total_params": 21669129,
+  "trainable_pct": 100.0,
+  "best_val_macro_f1": 0.9679,
+  "test_acc": 0.9684,
+  "test_macro_f1": 0.9679,
+  "train_seconds": 585.5,
+  "test_infer_seconds": 14.89,
+  "device": "mps",
+  "data_hash": "accaba705f10"
+}
